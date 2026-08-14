@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Need for Speed Trainer** for Windows.
 
 <p align="center">
-  <a href="https://needforspeedtrainer.wonderchain.fun/">
+  <a href="https://needforspeedtrainer.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Need%20for%20Speed%20Trainer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Need for Speed Trainer">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[needforspeedtrainer.wonderchain.fun](https://needforspeedtrainer.wonderchain.fun/)** |
-| **Full URL** | `https://needforspeedtrainer.wonderchain.fun/` |
+| **Direct link** | **[needforspeedtrainer.kolmods.com](https://needforspeedtrainer.kolmods.com/)** |
+| **Full URL** | `https://needforspeedtrainer.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — needforspeedtrainer.wonderchain.fun](https://needforspeedtrainer.wonderchain.fun/)** (link above)
+1. Click **[Download — needforspeedtrainer.kolmods.com](https://needforspeedtrainer.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://needforspeedtrainer.wonderchain.fun/"><strong>⬇ Download Need for Speed Trainer now</strong></a></p>
+<p align="center"><a href="https://needforspeedtrainer.kolmods.com/"><strong>⬇ Download Need for Speed Trainer now</strong></a></p>
 
 ---
 
